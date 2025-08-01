@@ -1,0 +1,298 @@
+.wayya {
+    text-align: center;
+    background-color: #eababa;
+}
+#picture +p{
+    font-size: large;
+}
+body{
+    background-color: rgb(34, 99, 76);
+    text-align: center;
+    margin: 0px;
+    background-attachment: fixed;
+    background-position: left;
+    background-repeat: no-repeat;
+}  
+
+p{
+    text-align: left;
+    text-shadow: none;
+}
+*{
+    margin: 10px;
+    padding: 10px0;
+}
+
+title{
+    font-weight: bold;
+}
+nav{
+  backdrop-filter: blur(450px);
+    position: sticky; top:0;
+    background-color: rgb(229, 235, 214);
+    padding: 0.5rem;
+}
+nav ul{
+    background-color: rgb(42, 53, 94);
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+nav a{
+    color: rgb(229, 230, 233);
+    text-decoration: double;
+    padding: 15px;
+    display: inline;
+    text-align: center;
+    font-weight: bolder;
+
+}
+nav ul li{
+    display: flex;
+    text-decoration:none;
+    padding: 0.5rem 1rem;
+    display: block;
+
+}
+.li:nth-child{
+    background-color: yellow;
+}
+.container ~p{
+    font-size:large;
+    display: flex;
+    flex-direction: row;
+    text-align:center;
+    margin-left: 0%;
+    margin-right: 100px;
+    margin: 0 ;
+    padding: 0;
+    background-color: rgb(207, 230, 172);
+}
+
+a[href*="google.com/search"] {
+  color: red !important;
+  font-weight: bold;
+}
+
+a[href*="google.com/search"]:hover {
+  color: #fff !important;      /* Changes text color to white on hover */
+  background-color: rgb(237, 19, 19);       /* Adds a red background on hover */
+  text-decoration: underline;  /* Underlines the link on hover */
+  border-radius: 4px;          /* Optional: rounds the corners */
+  padding: 2px 6px;            /* Optional: adds some padding */
+  transition: all 0.2s;        /* Smooth transition */
+}
+
+
+    body{
+        background-color: rgb(228, 228, 235)
+    }
+
+    .holder >p {
+     font-family: Arial, Helvetica, sans-serif;
+    font: size 1rem;;
+    display: flex;
+    flex-direction:column;
+    text-align:LEFT;
+    margin: 0 ;
+    padding:0;
+    background-color: rgb(130, 124, 124);
+    }
+.shabbe ~p{
+text-align: left;
+display: flex;
+margin: 0;
+padding-left: 0%;
+padding-right: 0;
+padding-inline-start: 10px;
+padding-inline: ;
+
+}
+
+nav ul li a:hover{
+    background-color: #575757;
+    border-radius: 5px;
+}
+
+main{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.collection{
+    margin:10px;
+    padding-bottom:100px;
+    display: flex;
+    padding-left: 600px;
+    text-align: center;
+}
+.roga{
+    text-align: center;
+    font-style: italic;
+    background-position: 200px;
+}
+#div{
+    border: 2px solid;
+    padding: 25px;
+    height: auto;
+    text-align: left;
+
+}
+.background-color{
+    text-rendering: auto;
+
+}
+.li:hover{
+    background-color: aquamarine;
+}
+
+
+
+
+.Icons {
+    background-color: hsl(203, 62%, 86%);
+  display: flex;
+  gap: 10px; /* space between icons, adjust as needed */
+  justify-content: center;
+  align-items: center;
+  border: none;
+  padding: 0;
+}
+
+.Icons a {
+  border: none;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+
+.Icons i {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+.Icons{
+    text-align:center;
+    
+}
+
+.Icons{
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.fa-solid.fa-house.fa-2x{
+    color: hsl(0, 4%, 9%);
+}
+.fa-solid.fa-house.fa-2x:hover{
+
+    color:hsl(0, 0%, 76%);
+}
+.fa-brands.fa-square-facebook.fa-2x{
+    color: blue;
+}
+.fa-brands.fa-square-facebook.fa-2x:hover{
+    color: rgb(87, 106, 87);
+}
+.fa-brands.fa-youtube.fa-2x{
+    color: hsl(15, 100%, 50%);
+
+}
+.fa-brands.fa-youtube.fa-2x:hover{
+    color:hsl(0,10%,80%);
+
+}
+.fa-brands.fa-tiktok.fa-2x{
+    color: rgb(12, 12, 12);
+}
+.fa-brands.fa-tiktok.fa-2x:hover{
+    color:hsl(0, 0%, 30%)
+}
+/* Mobile styles for screens up to 600px wide */
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+    padding: 0 5px;
+  }
+
+  h1, h2, h3 {
+    font-size: 1.2em;
+    text-align: center;
+  }
+
+  nav.navbar ul {
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+  }
+
+  nav.navbar ul li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  #picture img {
+    width: 100% !important;
+    height: auto !important;
+    margin-bottom: 10px;
+  }
+
+  .container,
+  .Icons,
+  form {
+    max-width: 100% !important;
+    padding: 10px !important;
+    box-sizing: border-box;
+  }
+
+  .Icons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  footer {
+    font-size: 0.9em;
+    text-align: center;
+    padding: 10px 0;
+  }
+}
+@media (max-width: 600px) {
+  /* ...existing code... */
+
+  .card-img-top,
+  .container img {
+    width: 100% !important;
+    height: auto !important;
+    display: block;
+    margin: 0 auto 10px auto;
+    max-width: 100%;
+  }
+
+  .container > div {
+    padding: 5px; 
+  }
+}
+.church-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Arial', sans-serif;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #274e45;
+  margin: 20px 0 10px 0;
+  letter-spacing: 1px;
+}
+
+.logo-icon {
+  font-size: 2.2rem;
+  margin-right: 12px;
+  color: #e63946;
+}
+
+.logo-text {
+  color: #171817;
+}
